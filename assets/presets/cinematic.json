@@ -1,0 +1,12 @@
+{
+    "name": "cinematic",
+    "description": "Slow, dramatic zooms with filmlike overlays",
+    "transition": "dissolve",
+    "effect": "ken_burns",
+    "overlay": [
+        "film_overlay",
+        "dust_particles"
+    ],
+    "subtitle_style": "classic",
+    "music_mood": "cinematic"
+}

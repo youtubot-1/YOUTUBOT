@@ -1,0 +1,149 @@
+{
+    "default": {
+        "Fontname": "Arial",
+        "Fontsize": "24",
+        "PrimaryColour": "&H00FFFFFF",
+        "OutlineColour": "&H00000000",
+        "BorderStyle": "1",
+        "Outline": "1",
+        "Shadow": "0",
+        "Alignment": "2",
+        "MarginV": "20"
+    },
+    "bold_yellow": {
+        "Fontname": "Impact",
+        "Fontsize": "28",
+        "PrimaryColour": "&H0000FFFF",
+        "OutlineColour": "&H00000000",
+        "BorderStyle": "1",
+        "Outline": "2",
+        "Shadow": "1",
+        "Alignment": "2",
+        "MarginV": "20"
+    },
+    "classic": {
+        "Fontname": "Times New Roman",
+        "Fontsize": "26",
+        "PrimaryColour": "&H00FFFFFF",
+        "OutlineColour": "&H00000000",
+        "BorderStyle": "1",
+        "Outline": "1",
+        "Alignment": "2",
+        "MarginV": "25"
+    },
+    "highlight": {
+        "Fontname": "Arial Black",
+        "Fontsize": "26",
+        "PrimaryColour": "&H00FFFF00",
+        "BackColour": "&H80000000",
+        "BorderStyle": "3",
+        "Outline": "0",
+        "Alignment": "2",
+        "MarginV": "20"
+    },
+    "horror": {
+        "Fontname": "Courier New",
+        "Fontsize": "22",
+        "PrimaryColour": "&H000000FF",
+        "OutlineColour": "&H00000000",
+        "BorderStyle": "1",
+        "Outline": "1",
+        "Shadow": "2",
+        "Alignment": "2",
+        "MarginV": "20",
+        "Spacing": "2"
+    },
+    "educational": {
+        "Fontname": "Verdana",
+        "Fontsize": "23",
+        "PrimaryColour": "&H00FFFFFF",
+        "BackColour": "&HBF0064C8",
+        "BorderStyle": "4",
+        "Outline": "0",
+        "Alignment": "2",
+        "MarginV": "20",
+        "MarginL": "30",
+        "MarginR": "30"
+    },
+    "news": {
+        "Fontname": "Arial",
+        "Fontsize": "25",
+        "Bold": "-1",
+        "PrimaryColour": "&H00FFFFFF",
+        "BackColour": "&HE00000C8",
+        "BorderStyle": "1",
+        "Outline": "4",
+        "Alignment": "2",
+        "MarginV": "20"
+    },
+    "luxury": {
+        "Fontname": "Georgia",
+        "Fontsize": "28",
+        "PrimaryColour": "&H0000D7FF",
+        "OutlineColour": "&H00000000",
+        "BorderStyle": "1",
+        "Outline": "2",
+        "Shadow": "2",
+        "Alignment": "2",
+        "MarginV": "25",
+        "Spacing": "3"
+    },
+    "truecrime": {
+        "Fontname": "Courier New",
+        "Fontsize": "23",
+        "PrimaryColour": "&H00E0E0E0",
+        "BackColour": "&HD9000014",
+        "BorderStyle": "3",
+        "Outline": "0",
+        "Alignment": "2",
+        "MarginV": "20"
+    },
+    "tech": {
+        "Fontname": "Consolas",
+        "Fontsize": "24",
+        "Bold": "-1",
+        "PrimaryColour": "&H0000FF00",
+        "OutlineColour": "&H00000000",
+        "BorderStyle": "1",
+        "Outline": "1",
+        "Shadow": "1",
+        "Alignment": "2",
+        "MarginV": "20"
+    },
+    "motivational": {
+        "Fontname": "Arial Black",
+        "Fontsize": "28",
+        "Bold": "-1",
+        "PrimaryColour": "&H00FFFFFF",
+        "OutlineColour": "&H000066FF",
+        "BorderStyle": "1",
+        "Outline": "2",
+        "Shadow": "3",
+        "Alignment": "2",
+        "MarginV": "25"
+    },
+    "asmr": {
+        "Fontname": "Georgia",
+        "Fontsize": "22",
+        "Italic": "-1",
+        "PrimaryColour": "&H00C4D5E8",
+        "OutlineColour": "&H00000000",
+        "BorderStyle": "1",
+        "Outline": "1",
+        "Shadow": "1",
+        "Alignment": "2",
+        "MarginV": "20"
+    },
+    "kids": {
+        "Fontname": "Comic Sans MS",
+        "Fontsize": "28",
+        "Bold": "-1",
+        "PrimaryColour": "&H00B469FF",
+        "OutlineColour": "&H00FFFFFF",
+        "BorderStyle": "1",
+        "Outline": "3",
+        "Shadow": "0",
+        "Alignment": "2",
+        "MarginV": "25"
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "scenes": [
+        {
+            "duration": 5,
+            "narration": "A beautiful sunrise over the ocean.",
+            "search_terms": "sunrise ocean",
+            "video_clips": [
+                "tests\\async_test\\videos\\raw\\scene_001_clip_01.mp4",
+                "tests\\async_test\\videos\\raw\\scene_001_clip_02.mp4",
+                "tests\\async_test\\videos\\raw\\scene_001_clip_03.mp4"
+            ]
+        },
+        {
+            "duration": 5,
+            "narration": "Modern city skyline at night with traffic.",
+            "search_terms": "city night traffic",
+            "video_clips": [
+                "tests\\async_test\\videos\\raw\\scene_002_clip_01.mp4",
+                "tests\\async_test\\videos\\raw\\scene_002_clip_02.mp4",
+                "tests\\async_test\\videos\\raw\\scene_002_clip_03.mp4"
+            ]
+        }
+    ]
+}

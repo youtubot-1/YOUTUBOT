@@ -1,0 +1,4 @@
+# Web GUI Dependencies
+streamlit>=1.28.0
+supabase>=2.0.0
+python-dotenv

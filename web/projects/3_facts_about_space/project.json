@@ -1,0 +1,119 @@
+{
+    "metadata": {
+        "title": "3 MIND-BLOWING SPACE FACTS That Will SHOCK You!",
+        "description": "Ever gazed at the night sky and wondered what incredible secrets it holds? 🌌 Prepare to have your perception of reality expanded with three incredibly STRANGE and FASCINATING facts about the UNIVERSE that most people don't know! From structures so vast they defy imagination, stretching billions of light-years across, to the peculiar 'smell' of the cosmos, space is truly stranger than fiction. You’ll also discover a planet literally made of diamonds! 💎 These short, powerful revelations will make you rethink everything you thought you knew about our universe. Get ready to have your mind blown! \n\nLiked these cosmic insights? Hit that subscribe button and ring the notification bell so you never miss another journey into the unknown! Let us know in the comments which fact surprised you the most!",
+        "thumbnails": [
+            "Stylized image of a young man (30s, dark hair, inquisitive expression) looking up at a swirling galaxy filled with vibrant blue and purple colors. Text Overlay: 'SPACE FACTS WILL SHOCK YOU!'",
+            "Close-up of a glittering, multifaceted diamond planet (like 55 Cancri e) with nebulae in the background, contrasting with a small human figure silhouetted against a distant, recognizable Earth-like planet. Text Overlay: 'DIAMOND PLANETS Exist?! 🤯'",
+            "A human hand, gloved like an astronaut's, holding a small, sparkling, metallic, almost burnt-looking asteroid fragment against a deep space background. The hand has a look of surprise. Text Overlay: 'The SHOCKING SMELL of Space! 👃'",
+            "A male presenter (30s, mixed ethnicity) standing against a vibrant cosmic backdrop, pointing excitedly. Text: '3 SPACE FACTS!' with glowing effects."
+        ],
+        "tags": "space facts,universe,mind blowing,cosmic,galaxy,astronomy,science,amazing space,unknown facts,space exploration,deep space,biggest structure,diamond planet,space smell,55 Cancri e,Hercules-Corona Borealis Great Wall,what is space,nasa,facts,science facts,space secrets,🤯,🌌,💎,science channel,educational,short video,youtube short,space wonders,universe explained,new discoveries,alien planets,exoplanets"
+    },
+    "scenes": [
+        {
+            "timestamp": 0,
+            "duration": 30,
+            "section": "HOOK",
+            "narration": "Ever stared at the night sky and felt an overwhelming sense of wonder? What if I told you the universe is even MORE bizarre than you could possibly imagine? In just 60 seconds, I'm going to drop three mind-bending space facts that will fundamentally change how you see our cosmos. From structures so massive they defy comprehension, to planets made of diamonds, and even the surprising 'smell' of space itself! You’re about to discover secrets that turn science fiction into science fact. Ready to have your mind completely blown? Let’s dive in!",
+            "image_prompt": "cinematic. Medium shot of a male presenter in his early 30s, mixed ethnicity, athletic build, short dark hair neatly styled, wearing a modern dark grey crew-neck t-shirt. He gazes directly at the camera with an intense, curious expression, leaning slightly forward as if sharing a secret. Environment: A subtly animated, deep space background with swirling nebulae and distant galaxies, hinting at vastness. Camera: Medium shot, eye level. Lighting: Soft, dramatic blue and purple hues from the background reflecting subtly on him, with a key light on his face. Mood: Mysterious, awe-inspiring, engaging.",
+            "engagement_note": "Rhetorical question, promise of specific value, open loop, pattern of 3s.",
+            "image_path": "projects\\3_facts_about_space\\image_001.png"
+        },
+        {
+            "timestamp": 30,
+            "duration": 3,
+            "section": "DEVELOPMENT",
+            "narration": "First up: imagine a structure so colossal, it stretches over 10 BILLION light-years across.",
+            "image_prompt": "cinematic. Close-up shot of a male presenter in his early 30s, mixed ethnicity, athletic build, short dark hair neatly styled, wearing a modern dark grey crew-neck t-shirt. He points upwards with a sense of scale, eyes slightly widened in amazement. Environment: A dynamic digital display appearing behind him, showing a faint, sprawling cosmic filament structure. Camera: Close-up, slightly high angle. Lighting: Backlit by the digital display's cool blue light, face well-lit. Mood: Astonished, vast.",
+            "engagement_note": "Surprising data/statistic",
+            "image_path": "projects\\3_facts_about_space\\image_002.png"
+        },
+        {
+            "timestamp": 33,
+            "duration": 2,
+            "section": "DEVELOPMENT",
+            "narration": "That's the Hercules-Corona Borealis Great Wall, the largest known structure in the entire observable universe.",
+            "image_prompt": "cinematic. Wide shot of a male presenter in his early 30s, mixed ethnicity, athletic build, short dark hair neatly styled, wearing a modern dark grey crew-neck t-shirt. He stands before an immense, detailed holographic projection of the Hercules-Corona Borealis Great Wall, which dominates the scene. Environment: A futuristic observatory interior with subtle control panels and dim ambient light. Camera: Wide shot, capturing the presenter and the holographic structure. Lighting: Glowing light from the hologram illuminating the scene, soft rim lighting on the presenter. Mood: Overwhelming, monumental.",
+            "engagement_note": "Specific value promise (largest structure)",
+            "image_path": "projects\\3_facts_about_space\\image_003.png"
+        },
+        {
+            "timestamp": 35,
+            "duration": 3,
+            "section": "DEVELOPMENT",
+            "narration": "It's a galactic supercluster, a cosmic web of galaxies, so big light takes billions of years just to cross it.",
+            "image_prompt": "cinematic. Extreme wide shot showcasing the Hercules-Corona Borealis Great Wall as a colossal, glowing filamentary structure made of countless galaxies, stretching across a vast, dark cosmic canvas. Environment: Deep space, filled with distant galaxies, nebulae, and dark matter filaments. No visible character. Camera: Extreme wide shot, orbiting slowly around the structure. Lighting: Natural light from distant stars and galaxies, highlighting the structure's glow. Mood: Infinite, incomprehensible scale.",
+            "engagement_note": "Concrete and visual example",
+            "image_path": "projects\\3_facts_about_space\\image_004.png"
+        },
+        {
+            "timestamp": 38,
+            "duration": 3,
+            "section": "DEVELOPMENT",
+            "narration": "Next, what do you think space smells like? Nothing, right? Wrong!",
+            "image_prompt": "cinematic. Medium shot of a male presenter in his early 30s, mixed ethnicity, athletic build, short dark hair neatly styled, wearing a modern dark grey crew-neck t-shirt. He holds his hand to his chin in a thoughtful, questioning gesture, a slight smirk playing on his lips. Environment: A sterile, futuristic spacecraft interior, with smooth metallic walls and soft, diffused white lighting. Camera: Medium shot, eye level. Lighting: Even, clean white light. Mood: Intrigued, curious.",
+            "engagement_note": "Rhetorical question, surprising data",
+            "image_path": "projects\\3_facts_about_space\\image_005.png"
+        },
+        {
+            "timestamp": 41,
+            "duration": 2,
+            "section": "DEVELOPMENT",
+            "narration": "Astronauts report a distinct odor after spacewalks.",
+            "image_prompt": "cinematic. Close-up shot of a male presenter in his early 30s, mixed ethnicity, athletic build, short dark hair neatly styled, wearing a modern dark grey crew-neck t-shirt. He gestures with his hands as if explaining a complex concept, eyes slightly crinkled in thought. Environment: Behind him, a subtle graphic appears showing molecular structures and energy particles. Camera: Close-up, slightly low angle. Lighting: Cool blue and white lights from the graphic reflecting on his face. Mood: Explanatory, insightful.",
+            "engagement_note": "Surprising data",
+            "image_path": "projects\\3_facts_about_space\\image_006.png"
+        },
+        {
+            "timestamp": 43,
+            "duration": 3,
+            "section": "DEVELOPMENT",
+            "narration": "They describe it as a metallic, ozone, or even burnt steak aroma, believed to be from dying stars and high-energy particles.",
+            "image_prompt": "cinematic. Macro close-up on shimmering, metallic-looking space dust and small, charred asteroid fragments, suspended in a dark, slightly glowing nebula. Hints of deep red and orange. No visible character. Environment: Microscopic view of cosmic debris. Camera: Extreme close-up, panning slowly over the particles. Lighting: Ethereal glow from the nebula, highlighting textures. Mood: Detailed, mysterious, subtly unsettling.",
+            "engagement_note": "Concrete and visual story",
+            "image_path": "projects\\3_facts_about_space\\image_008.png"
+        },
+        {
+            "timestamp": 46,
+            "duration": 3,
+            "section": "DEVELOPMENT",
+            "narration": "Finally, picture a planet where diamonds aren't rare, they ARE the planet.",
+            "image_prompt": "cinematic. Medium shot of a male presenter in his early 30s, mixed ethnicity, athletic build, short dark hair neatly styled, wearing a modern dark grey crew-neck t-shirt. He holds an imaginary object in his hands, presenting it with a look of awe and disbelief. Environment: A dimly lit room with subtle holographic projections of glittering geometric shapes in the background. Camera: Medium shot, slightly low angle. Lighting: Spotlights on the presenter, with ambient sparkling light from the holograms. Mood: Marveling, wondrous.",
+            "engagement_note": "Rhetorical question, progressive revelation"
+        },
+        {
+            "timestamp": 49,
+            "duration": 2,
+            "section": "DEVELOPMENT",
+            "narration": "Meet 55 Cancri e, dubbed the 'diamond planet'.",
+            "image_prompt": "cinematic. Close-up shot of a male presenter in his early 30s, mixed ethnicity, athletic build, short dark hair neatly styled, wearing a modern dark grey crew-neck t-shirt. He gestures emphatically with one hand, his expression conveying astonishment. Environment: A vibrant, detailed holographic projection of a planet's cross-section, showing a massive crystalline core. Camera: Close-up, eye level. Lighting: Bright, sparkling light emanating from the holographic planet, casting reflections. Mood: Exaggerated awe, incredible.",
+            "engagement_note": "Surprising data/statistic"
+        },
+        {
+            "timestamp": 51,
+            "duration": 3,
+            "section": "DEVELOPMENT",
+            "narration": "This super-Earth is believed to have a core of pure crystalline carbon, essentially a massive, glittering diamond.",
+            "image_prompt": "cinematic. Wide shot of a breathtaking alien planet, 55 Cancri e, depicted as a gigantic, sparkling diamond sphere, reflecting nebulae and distant stars with dazzling intensity. No visible character. Environment: Deep space, with a nearby gas giant and colorful nebulae framing the diamond planet. Camera: Wide shot, slowly orbiting the planet. Lighting: Brilliant, multi-faceted reflections of starlight and nebulae off the planet's surface. Mood: Glamorous, unbelievable wealth.",
+            "engagement_note": "Concrete and visual example"
+        },
+        {
+            "timestamp": 54,
+            "duration": 3,
+            "section": "OUTRO",
+            "narration": "Just three mind-bending facts in under a minute, proving the universe is a place of endless, unbelievable wonders.",
+            "image_prompt": "cinematic. Medium shot of a male presenter in his early 30s, mixed ethnicity, athletic build, short dark hair neatly styled, wearing a modern dark grey crew-neck t-shirt. He smiles genuinely, looking appreciative towards the viewer. Environment: A dynamic, swirling galactic background, slowly fading into a more neutral, inviting blue. Camera: Medium shot, eye level. Lighting: Warm, inviting glow from the background. Mood: Positive, appreciative, thoughtful.",
+            "engagement_note": "Recap, value reinforcement"
+        },
+        {
+            "timestamp": 57,
+            "duration": 3,
+            "section": "CALL TO ACTION",
+            "narration": "Which one shocked you most? Tell us below, and subscribe for more cosmic journeys!",
+            "image_prompt": "cinematic. Close-up shot of a male presenter in his early 30s, mixed ethnicity, athletic build, short dark hair neatly styled, wearing a modern dark grey crew-neck t-shirt. He points directly at the camera with an encouraging, friendly smile. Environment: A minimalist, bright white studio setting with subtle glowing blue lines. A 'Subscribe' button graphic appears faintly behind him. Camera: Close-up, eye level. Lighting: Bright, clean, and inviting. Mood: Encouraging, friendly, clear.",
+            "engagement_note": "Direct call to action (comment, subscribe)"
+        }
+    ],
+    "audio_path": "projects\\3_facts_about_space\\audio\\voiceover.mp3"
+}

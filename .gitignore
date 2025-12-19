@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+.eggs/
+*.egg-info/
+*.egg
+
+# Secrets and credentials - NEVER COMMIT
+config/secrets.env
+config/service_account.json
+.env
+*.pem
+*.key
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project outputs
+projects/*/
+output/
+*.mp4
+*.mp3
+*.wav
+*.png
+*.jpg
+*.jpeg
+
+# Logs
+logs/
+*.log
+
+# Cache
+.cache/
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp files
+temp_chunks/
+*.tmp

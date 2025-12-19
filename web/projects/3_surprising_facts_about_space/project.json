@@ -1,0 +1,100 @@
+{
+    "metadata": {
+        "title": "3 SHOCKING Space Facts That Will BLOW Your Mind",
+        "description": "Think you know space? 🤯 Think again! In this mind-bending 60-second video, we're diving into three of the most unexpected revelations about our universe that science has uncovered. \n\nFrom black holes so vast they dwarf our entire solar system – yes, bigger than ALL our planets combined – to distant exoplanets literally made of solid diamonds, and even the bizarre, distinct 'smell' of the cosmos as reported by seasoned astronauts – prepare to have your perceptions shattered and your mind expanded. 🌌 ✨\n\nThese aren't just obscure facts; they're profound discoveries that challenge everything we thought we knew about what's out there. The universe is far stranger and more beautiful than you can imagine! What's your favorite space mystery? Let us know in the comments below! 👇\n\nIf you love exploring the unknown and crave more cosmic adventures, hit that subscribe button and ring the notification bell so you never miss our journeys to the edge of reality!",
+        "thumbnails": [
+            "Idea 1: A female astronaut, wide-eyed in awe, looking at a glittering, stylized diamond planet against a backdrop of a massive, swirling black hole. Text overlay: 'SPACE SECRETS!' (bold, futuristic font, glowing effect).",
+            "Idea 2: A hand holding a glowing, raw diamond, superimposed over a distant nebula. Subtle smoke/vapor effects. Text: 'DIAMOND PLANET?' (question mark, slightly mysterious font).",
+            "Idea 3: A dramatic, close-up shot of a stylized astronaut helmet visor reflecting a distorted, massive galaxy. The visor appears slightly scorched or metallic. Text: 'THE TRUTH ABOUT SPACE!' (aggressive, sharp font, red accents)."
+        ],
+        "tags": "space,facts,universe,astronomy,black holes,diamond planet,cosmos,nasa,science,shocking,mind blowing,surprising facts,space secrets,cosmic,galaxy,stars,planets,astronauts,outer space,what is space,unbelievable space facts,space exploration,new discoveries,space documentary,quick facts,60 second video,short facts"
+    },
+    "scenes": [
+        {
+            "timestamp": 0,
+            "duration": 30,
+            "section": "HOOK",
+            "narration": "What if everything you thought you knew about space was just scratching the surface? Get ready, because in the next 60 seconds, I'm revealing three mind-blowing cosmic facts that will completely redefine your understanding of the universe. First, imagine a black hole so colossal it makes our sun look like a speck of dust, one that could swallow our entire solar system without a burp. Then, picture a planet where diamonds aren't rare gems but the literal crust you could walk on. And finally, what if space isn't silent, but actually has a distinct, bizarre scent? Prepare for your perceptions to be shattered.",
+            "image_prompt": "cinematic. Medium shot of a female astrophysicist in her late 20s, slim build, dark hair tied back, wearing a sleek, dark space-themed jacket with subtle glowing elements. She stands in a high-tech observatory, gesturing with one hand towards a massive, translucent holographic display showing a swirling galaxy and distant nebulae. Environment: a futuristic, dimly lit observatory with large glass panels overlooking a star-filled cosmos. Camera: medium shot, eye level. Lighting: soft, ethereal blue and purple light emanating from the display and faint distant stars. Mood: mysterious, awe-inspiring, intellectually stimulating.",
+            "engagement_note": "Open loop (3 facts), rhetorical questions, specific value promise, surprising data/concept"
+        },
+        {
+            "timestamp": 30,
+            "duration": 2,
+            "section": "DEVELOPMENT",
+            "narration": "Let's start with black holes. Forget the typical image of a cosmic vacuum cleaner.",
+            "image_prompt": "cinematic. Close-up of a female astrophysicist in her late 20s, slim build, dark hair tied back, wearing a sleek, dark space-themed jacket with subtle glowing elements. She raises an eyebrow, a slight look of intrigued surprise on her face. Her eyes are wide with wonder. Environment: the same futuristic observatory, but the holographic display is now showing a distorted, dark void. Camera: close-up, slightly Dutch angle. Lighting: dramatic, harsh white light from an unseen source, casting deep shadows. Mood: intriguing, slightly unsettling."
+        },
+        {
+            "timestamp": 32,
+            "duration": 3,
+            "section": "DEVELOPMENT",
+            "narration": "Some are incomprehensibly vast. Take TON 618, a supermassive black hole with a mass 66 BILLION times our sun, its event horizon larger than our solar system!",
+            "image_prompt": "cinematic. Wide shot of a stylized, immense supermassive black hole (TON 618) dominating the frame, with accretion disk glowing intensely orange and red. Tiny, almost imperceptible planets and stars are being pulled into its gravity well. Our solar system (represented by tiny orbital lines) is superimposed, appearing minuscule in comparison. Environment: deep space, cosmic dust and gas clouds. Camera: wide shot, slightly high angle. Lighting: intense, vibrant light from the accretion disk contrasting with the dark void of the black hole. Mood: overwhelmingly vast, terrifyingly beautiful."
+        },
+        {
+            "timestamp": 35,
+            "duration": 2,
+            "section": "DEVELOPMENT",
+            "narration": "Next, imagine a world where the very ground beneath your feet is pure diamond.",
+            "image_prompt": "cinematic. Medium shot of a female astrophysicist in her late 20s, slim build, dark hair tied back, wearing a sleek, dark space-themed jacket with subtle glowing elements. She holds a rough, fist-sized glowing diamond as if presenting it. She has a curious, almost playful smirk. Environment: the observatory, but the holographic display now shows a shimmering, crystalline planet. Camera: medium shot, eye level. Lighting: warm, sparkling light reflecting off the diamond and display. Mood: wondrous, luxurious, magical."
+        },
+        {
+            "timestamp": 37,
+            "duration": 3,
+            "section": "DEVELOPMENT",
+            "narration": "Meet 55 Cancri e, a 'super-Earth' planet possibly made largely of diamond, thanks to its carbon-rich composition and extreme pressures!",
+            "image_prompt": "cinematic. Wide shot of the exoplanet 55 Cancri e, depicted as a sparkling, multi-faceted diamond sphere orbiting a distant star. The surface reflects light with brilliant flashes. Environment: a dark, star-filled cosmos. Camera: wide shot, low angle, emphasizing the grandeur of the planet. Lighting: harsh, direct light from the distant star, creating brilliant reflections on the diamond surface. Mood: dazzling, fantastical, awe-inspiring."
+        },
+        {
+            "timestamp": 40,
+            "duration": 2,
+            "section": "DEVELOPMENT",
+            "narration": "Finally, what does space actually smell like? Astronauts have reported it, and it's not what you think.",
+            "image_prompt": "cinematic. Close-up of a female astrophysicist in her late 20s, slim build, dark hair tied back, wearing a sleek, dark space-themed jacket with subtle glowing elements. She sniffs the air thoughtfully, a quizzical expression on her face. Her eyes are closed slightly. Environment: observatory, display shows a vague, swirling gaseous cloud. Camera: close-up, eye level. Lighting: soft, neutral overhead light. Mood: curious, contemplative."
+        },
+        {
+            "timestamp": 42,
+            "duration": 3,
+            "section": "DEVELOPMENT",
+            "narration": "It's often described as burnt metal, hot raspberries, or seared steak, remnants of dying stars and cosmic processes.",
+            "image_prompt": "cinematic. Abstract, artistic depiction of swirling cosmic dust and gas clouds in deep space, with subtle shimmering visual effects hinting at scents. Hints of metallic sheen and warm, reddish hues. Environment: deep space nebula. Camera: wide shot, tracking fluidly. Lighting: glowing, internal light from nebulae. Mood: ethereal, mysterious, sensory."
+        },
+        {
+            "timestamp": 45,
+            "duration": 2,
+            "section": "DEVELOPMENT",
+            "narration": "From monstrous black holes to glittering diamond worlds and the strange scent of stellar death,",
+            "image_prompt": "cinematic. Medium shot of a female astrophysicist in her late 20s, slim build, dark hair tied back, wearing a sleek, dark space-themed jacket with subtle glowing elements. Arms crossed, a thoughtful and slightly knowing smile on her face. She looks directly at the camera. Environment: the futuristic observatory, the holographic display shows a montage of the black hole, diamond planet, and nebula scenes quickly transitioning. Camera: medium shot, eye level. Lighting: dynamic, shifting colors from the montage on the display reflecting on her face. Mood: insightful, contemplative."
+        },
+        {
+            "timestamp": 47,
+            "duration": 3,
+            "section": "DEVELOPMENT",
+            "narration": "the universe constantly challenges our imagination. These are just a few secrets of an infinitely complex cosmos.",
+            "image_prompt": "cinematic. Wide shot of a breathtaking panoramic view of a distant, vibrant galaxy stretching across the screen, filled with countless stars and nebulae. Environment: deep, dark cosmos. Camera: wide shot, slow upward pan. Lighting: brilliant, natural light from distant stars and nebulae. Mood: overwhelmingly vast, inspiring, beautiful."
+        },
+        {
+            "timestamp": 50,
+            "duration": 2,
+            "section": "DEVELOPMENT",
+            "narration": "There's always more to discover, always more to learn.",
+            "image_prompt": "cinematic. Close-up of a female astrophysicist in her late 20s, slim build, dark hair tied back, wearing a sleek, dark space-themed jacket with subtle glowing elements. She looks directly at the camera with an inviting, encouraging smile and nods slightly. Environment: observatory, now with a subtly glowing 'SUBSCRIBE' button projected onto the holographic display behind her. Camera: close-up, eye level. Lighting: warm, inviting glow. Mood: friendly, encouraging."
+        },
+        {
+            "timestamp": 52,
+            "duration": 4,
+            "section": "DEVELOPMENT",
+            "narration": "If you found these facts mind-blowing, hit that subscribe button for more cosmic revelations!",
+            "image_prompt": "cinematic. Wide shot of a female astrophysicist in her late 20s, slim build, dark hair tied back, wearing a sleek, dark space-themed jacket with subtle glowing elements. She is animatedly pointing towards a large, glowing, stylized 'SUBSCRIBE' button that hovers in the air in front of her. A subtle 'ring bell' icon appears next to it. Environment: futuristic observatory. Camera: wide shot, slightly low angle. Lighting: bright, energetic glow from the 'subscribe' elements. Mood: energetic, engaging."
+        },
+        {
+            "timestamp": 56,
+            "duration": 4,
+            "section": "DEVELOPMENT",
+            "narration": "Keep looking up, explorers. The universe awaits.",
+            "image_prompt": "cinematic. Extreme wide shot of a female astrophysicist in her late 20s, slim build, dark hair tied back, wearing a sleek, dark space-themed jacket with subtle glowing elements. She is a small figure standing silhouetted against a massive, vibrant, deep space nebula. A minimalist channel logo (e.g., stylized 'Cosmic Insight' text) fades in subtly in the bottom corner. Environment: deep space, beyond the observatory structure. Camera: extreme wide shot, high angle, pulling back. Lighting: dramatic, colorful light from the nebula. Mood: epic, hopeful, inspiring."
+        }
+    ],
+    "audio_path": "projects\\3_surprising_facts_about_space\\audio\\voiceover.mp3"
+}
