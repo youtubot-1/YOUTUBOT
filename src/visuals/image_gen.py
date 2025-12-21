@@ -11,18 +11,18 @@ from src.utils.apis.vertex_images import call_vertex_image_api
 
 # Logic moved to src.utils.apis.*
 
-async def generate_image(prompt, output_file, provider="openai", model=None):
+async def generate_image(prompt, output_file, provider="google", model=None):
     """
     Dispatcher for image generation.
     """
     if provider == "google":
-        model_name = model if model else "imagen-3.0-generate-001"
-        return await call_vertex_image_api(prompt, output_file, model_name)
+        # Pass model to vertex API (uses imagen-3.0-fast-generate-001 by default for higher quota)
+        return await call_vertex_image_api(prompt, output_file, model)
     else:
         return await call_openai_image_api(prompt, output_file)
 
 
-async def generate_images_batch(input_data, output_dir, provider="openai", model=None):
+async def generate_images_batch(input_data, output_dir, provider="google", model=None):
     """
     Generates images for all prompts in parallel.
     Args:
@@ -64,7 +64,7 @@ async def generate_images_batch(input_data, output_dir, provider="openai", model
     # 2. Adaptive Concurrency Loop
     # Start with conservative limit to avoid quota issues
     # Google Vertex has strict quotas, use 2 to be safe
-    current_limit = 2 if provider == "google" else 5
+    current_limit = 5 if provider == "google" else 5
     
     # Max quota retries to prevent infinite loop
     max_quota_retries = 3

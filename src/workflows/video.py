@@ -87,11 +87,21 @@ async def run_video_workflow(
         total_scenes = len(scenes)
         
         if visual_mode == "ai_images":
-            image_paths = [s.get('image_path') for s in scenes]
-            # Verify images exist
-            missing = [p for p in image_paths if not p or not os.path.exists(p)]
-            if missing:
-                raise ValueError(f"Missing image files: {missing}")
+            # Filter to valid images only (handle partial generation gracefully)
+            valid_pairs = [(s, d) for s, d in zip(scenes, scene_durations) 
+                           if s.get('image_path') and os.path.exists(s.get('image_path', ''))]
+            
+            if not valid_pairs:
+                raise ValueError("No valid images available for video assembly")
+            
+            missing_count = len(scenes) - len(valid_pairs)
+            if missing_count > 0:
+                print(f"   Warning: Skipping {missing_count} scenes with missing images ({len(valid_pairs)}/{len(scenes)} available)")
+            
+            # Extract valid paths and durations
+            valid_scenes, valid_durations = zip(*valid_pairs)
+            image_paths = [s.get('image_path') for s in valid_scenes]
+            scene_durations = list(valid_durations)
             
             # Using thread executor for CPU bound rendering
             loop = asyncio.get_running_loop()

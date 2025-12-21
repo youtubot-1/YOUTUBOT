@@ -5,10 +5,15 @@ Handles generation and burning of subtitles
 import os
 import shutil
 import json
+from pathlib import Path
+
+# Get project root for reliable path resolution
+_SUBTITLES_FILE_PATH = Path(__file__)
+_PROJECT_ROOT = _SUBTITLES_FILE_PATH.parent.parent.parent
 
 def load_subtitle_styles():
     """Load subtitle styles from assets/subtitles/subtitle_styles.json."""
-    style_path = os.path.join(os.getcwd(), 'assets', 'subtitles', 'subtitle_styles.json')
+    style_path = _PROJECT_ROOT / 'assets' / 'subtitles' / 'subtitle_styles.json'
     try:
         with open(style_path, 'r', encoding='utf-8') as f:
             return json.load(f)

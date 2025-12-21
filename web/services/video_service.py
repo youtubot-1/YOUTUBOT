@@ -101,6 +101,12 @@ def _run_generation_async(
         from src.workflows.production import run_production_workflow
         from src.config.config_manager import ProductionConfig
         from src.audio.music import get_background_music
+        import shutil
+        
+        # Create video-specific output directory for web generations
+        output_dir = PROJECT_ROOT / "projects" / "web_generations" / video_id
+        output_dir.mkdir(parents=True, exist_ok=True)
+        output_dir_str = str(output_dir)
         
         # Build config from dict
         video_preset = config_dict.get("video_preset") or "cinematic"
@@ -141,7 +147,8 @@ def _run_generation_async(
             voice=None,
             video_preset=video_preset,
             output_file=None,
-            overlays=None
+            overlays=None,
+            output_dir=output_dir_str  # Pass video-specific directory
         )
         
         # Progress callback that updates DB and checks timeout
@@ -156,6 +163,7 @@ def _run_generation_async(
         
         try:
             logger.info(f"Starting production workflow for video {video_id}")
+            logger.info(f"Output directory: {output_dir_str}")
             
             # Run the production workflow with progress callback
             output_path = await run_production_workflow(config, on_progress=on_progress)
@@ -167,6 +175,14 @@ def _run_generation_async(
             # Mark complete and deduct credit
             mark_video_completed(video_id, video_url, user_id)
             logger.info(f"Video {video_id} completed successfully")
+            
+            # Cleanup: Delete local project folder after successful upload
+            try:
+                if output_dir.exists():
+                    shutil.rmtree(output_dir)
+                    logger.info(f"Cleaned up local files: {output_dir}")
+            except Exception as cleanup_error:
+                logger.warning(f"Failed to cleanup {output_dir}: {cleanup_error}")
             
         except TimeoutError as e:
             logger.error(f"Video {video_id} timed out: {e}")

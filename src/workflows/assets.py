@@ -40,14 +40,18 @@ async def run_assets_workflow(
         print(f"[SCRIPT] Starting Script Generation for topic: {config.topic}")
         report(5, "Script Generation")
         
-        # Create temp script config (defaults)
+        # Create temp script config with all relevant fields
         script_config = ScriptConfig(
             topic=config.topic,
-            duration=1.0, # Default duration
+            duration=config.duration,
             visual_source=config.visual_mode,
-            language="en", # Default language or add to AssetsConfig if needed
+            language=config.language,
             provider=config.script_provider,
-            output_path=os.path.join(config.output_dir, "script_generated.txt") # Temp output
+            style=config.style,
+            total_images=config.total_images,
+            source_url=config.source_url,
+            instructions=config.instructions,
+            output_path=os.path.join(config.output_dir, "script_generated.txt")
         )
         
         result = await run_script_workflow(script_config)

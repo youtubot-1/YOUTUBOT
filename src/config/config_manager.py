@@ -38,6 +38,9 @@ class ProductionConfig:
     video_preset: Optional[str]
     output_file: Optional[str]
     overlays: Optional[List[str]]
+    
+    # Web GUI specific - custom output directory
+    output_dir: Optional[str] = None
 
 @dataclass
 class ScriptConfig:
@@ -123,6 +126,13 @@ class AssetsConfig:
     project_file: Optional[str] = None # Existing project
     topic: Optional[str] = None # Start from scratch
     script_provider: Optional[str] = "google"
+    # Fields needed for script generation (from web GUI)
+    duration: float = 1.0
+    language: str = "en"
+    style: Optional[str] = None
+    total_images: Optional[int] = None
+    source_url: Optional[str] = None
+    instructions: Optional[str] = None
 
 def assets_config_from_args(args: Namespace) -> AssetsConfig:
     """Create AssetsConfig from CLI arguments."""
@@ -161,14 +171,19 @@ class VideoConfig:
 import json
 import os
 
+# Get project root for reliable path resolution
+_CONFIG_FILE_PATH = Path(__file__)
+_PROJECT_ROOT = _CONFIG_FILE_PATH.parent.parent.parent
+
 def load_video_preset(preset_name: str) -> dict:
     """Load video preset configuration from assets/presets."""
     if not preset_name:
         return {}
-        
-    preset_path = os.path.join(os.getcwd(), 'assets', 'presets', f"{preset_name}.json")
+    
+    # Use absolute path based on project root
+    preset_path = _PROJECT_ROOT / "assets" / "presets" / f"{preset_name}.json"
     try:
-        if os.path.exists(preset_path):
+        if preset_path.exists():
             with open(preset_path, 'r', encoding='utf-8') as f:
                 return json.load(f)
         print(f"Warning: Preset file not found: {preset_path}")

@@ -39,13 +39,18 @@ async def run_production_workflow(
     report(5, "Initializing")
     
     # 1. Setup Directories
-    # Use topic sanitized as project name if output not specified
-    project_slug = config.topic.lower().replace(" ", "_")[:50]
-    base_dir = os.path.join("projects", project_slug)
+    # Use output_dir from config if provided (web mode), otherwise generate from topic (CLI mode)
+    if config.output_dir:
+        base_dir = config.output_dir
+        project_slug = os.path.basename(base_dir)
+    else:
+        project_slug = config.topic.lower().replace(" ", "_")[:50]
+        base_dir = os.path.join("projects", project_slug)
+    
     os.makedirs(base_dir, exist_ok=True)
     
     # 2. Run Assets Workflow (Script + Audio + Visuals)
-    # We map ProductionConfig to AssetsConfig
+    # We map ProductionConfig to AssetsConfig with ALL relevant fields
     print("\n[ASSETS] STEP 1: Generating Assets...")
     report(10, "Script Generation")
     
@@ -58,7 +63,14 @@ async def run_production_workflow(
         visual_mode=config.visual_source, # 'ai_images' or 'stock_video'
         visual_provider=config.image_provider,
         visual_model=config.visual_model,
-        project_file=None # Signal to start from scratch
+        project_file=None, # Signal to start from scratch
+        # Pass all script generation fields
+        duration=config.duration,
+        language=config.language,
+        style=config.style,
+        total_images=config.total_images,
+        source_url=config.source_url,
+        instructions=config.instructions
     )
     
     try:
