@@ -144,7 +144,7 @@ def _run_generation_async(
             subtitle_style="default",
             skip_video=False,
             visual_model=None,
-            voice=None,
+            voice=config_dict.get("voice_id"),  # Pass voice_id to config
             video_preset=video_preset,
             output_file=None,
             overlays=None,
@@ -211,7 +211,8 @@ def start_video_generation(
     duration: float,
     visual_source: str,
     language: str,
-    audio_provider: str,
+    voice_id: Optional[str] = None,
+    audio_provider: Optional[str] = None,
     source_url: Optional[str] = None,
     video_preset: Optional[str] = None,
     visual_style: Optional[str] = None,
@@ -256,6 +257,7 @@ def start_video_generation(
             "duration": duration,
             "visual_source": visual_source,
             "language": language,
+            "voice_id": voice_id,
             "audio_provider": audio_provider,
             "video_preset": video_preset,
             "visual_style": visual_style,
@@ -274,7 +276,8 @@ def start_video_generation(
         "duration": duration,
         "visual_source": visual_source,
         "language": language,
-        "audio_provider": audio_provider,
+        "voice_id": voice_id,  # New voice_id parameter
+        "audio_provider": audio_provider or "gemini",  # Fallback for legacy
         "video_preset": video_preset or "cinematic",
         "visual_style": visual_style,
         "image_provider": image_provider,

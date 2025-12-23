@@ -39,7 +39,8 @@ async def run_audio_workflow(config: AudioConfig) -> dict:
             project_file = await generate_audio_from_project(
                 input_file=config.input_file,
                 output_dir=output_dir,
-                provider=config.provider
+                provider=config.provider,
+                voice_id=config.voice  # Pass voice as voice_id for VoiceRouter
             )
             
             print(f"✅ Audio generated for project. Updated project file: {project_file}")

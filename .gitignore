@@ -30,6 +30,7 @@ projects/*/
 output/
 *.mp4
 *.mp3
+!assets/voices/previews/*.mp3
 *.wav
 *.png
 *.jpg

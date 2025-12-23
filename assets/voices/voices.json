@@ -1,0 +1,896 @@
+{
+    "voices": [
+        {
+            "id": "diego",
+            "voice_id": "Diego",
+            "name": "Diego",
+            "provider": "inworld",
+            "language": "es",
+            "gender": "male",
+            "preview": "diego.mp3"
+        },
+        {
+            "id": "lupita",
+            "voice_id": "Lupita",
+            "name": "Lupita",
+            "provider": "inworld",
+            "language": "es",
+            "gender": "female",
+            "preview": "lupita.mp3"
+        },
+        {
+            "id": "miguel",
+            "voice_id": "Miguel",
+            "name": "Miguel",
+            "provider": "inworld",
+            "language": "es",
+            "gender": "male",
+            "preview": "miguel.mp3"
+        },
+        {
+            "id": "rafael",
+            "voice_id": "Rafael",
+            "name": "Rafael",
+            "provider": "inworld",
+            "language": "es",
+            "gender": "male",
+            "preview": "rafael.mp3"
+        },
+        {
+            "id": "david",
+            "voice_id": "Nh2zY9kknu6z4pZy6FhD",
+            "name": "David",
+            "provider": "elevenlabs",
+            "language": "es",
+            "gender": "male",
+            "preview": "david.mp3"
+        },
+        {
+            "id": "alberto",
+            "voice_id": "l1zE9xgNpUTaQCZzpNJa",
+            "name": "Alberto",
+            "provider": "elevenlabs",
+            "language": "es",
+            "gender": "male",
+            "preview": "alberto.mp3"
+        },
+        {
+            "id": "benjamin",
+            "voice_id": "80lPKtzJMPh1vjYMUgwe",
+            "name": "Benjamin",
+            "provider": "elevenlabs",
+            "language": "es",
+            "gender": "male",
+            "preview": "benjamin.mp3"
+        },
+        {
+            "id": "fernando",
+            "voice_id": "dlGxemPxFMTY7iXagmOj",
+            "name": "Fernando",
+            "provider": "elevenlabs",
+            "language": "es",
+            "gender": "male",
+            "preview": "fernando.mp3"
+        },
+        {
+            "id": "carmelo",
+            "voice_id": "5egO01tkUjEzu7xSSE8M",
+            "name": "Carmelo",
+            "provider": "elevenlabs",
+            "language": "es",
+            "gender": "male",
+            "preview": "carmelo.mp3"
+        },
+        {
+            "id": "martin",
+            "voice_id": "W5JElH3dK1UYYAiHH7uh",
+            "name": "Martin",
+            "provider": "elevenlabs",
+            "language": "es",
+            "gender": "male",
+            "preview": "martin.mp3"
+        },
+        {
+            "id": "faraon",
+            "voice_id": "9TcPbUAhHnAV8mzFDAWU",
+            "name": "Faraon",
+            "provider": "elevenlabs",
+            "language": "es",
+            "gender": "male",
+            "preview": "faraon.mp3"
+        },
+        {
+            "id": "jhenny",
+            "voice_id": "2Lb1en5ujrODDIqmp7F3",
+            "name": "Jhenny",
+            "provider": "elevenlabs",
+            "language": "es",
+            "gender": "female",
+            "preview": "jhenny.mp3"
+        },
+        {
+            "id": "tatiana",
+            "voice_id": "2rigMbVWLdqtBSCahJFX",
+            "name": "Tatiana",
+            "provider": "elevenlabs",
+            "language": "es",
+            "gender": "female",
+            "preview": "tatiana.mp3"
+        },
+        {
+            "id": "kate_es",
+            "voice_id": "EYBbN7OENxAX5QX56IiW",
+            "name": "Kate",
+            "provider": "elevenlabs",
+            "language": "es",
+            "gender": "female",
+            "preview": "kate_es.mp3"
+        },
+        {
+            "id": "arturo",
+            "voice_id": "N2HSRirbsHTZ8DE2WqjB",
+            "name": "Arturo",
+            "provider": "elevenlabs",
+            "language": "es",
+            "gender": "male",
+            "preview": "arturo.mp3"
+        },
+        {
+            "id": "luis",
+            "voice_id": "ziigB5Dny14v5lDIHo0x",
+            "name": "Luis",
+            "provider": "elevenlabs",
+            "language": "es",
+            "gender": "male",
+            "preview": "luis.mp3"
+        },
+        {
+            "id": "alex",
+            "voice_id": "Alex",
+            "name": "Alex",
+            "provider": "inworld",
+            "language": "en",
+            "gender": "male",
+            "preview": "alex.mp3"
+        },
+        {
+            "id": "ashley",
+            "voice_id": "Ashley",
+            "name": "Ashley",
+            "provider": "inworld",
+            "language": "en",
+            "gender": "female",
+            "preview": "ashley.mp3"
+        },
+        {
+            "id": "blake",
+            "voice_id": "Blake",
+            "name": "Blake",
+            "provider": "inworld",
+            "language": "en",
+            "gender": "male",
+            "preview": "blake.mp3"
+        },
+        {
+            "id": "carter",
+            "voice_id": "Carter",
+            "name": "Carter",
+            "provider": "inworld",
+            "language": "en",
+            "gender": "male",
+            "preview": "carter.mp3"
+        },
+        {
+            "id": "clive",
+            "voice_id": "Clive",
+            "name": "Clive",
+            "provider": "inworld",
+            "language": "en",
+            "gender": "male",
+            "preview": "clive.mp3"
+        },
+        {
+            "id": "craig",
+            "voice_id": "Craig",
+            "name": "Craig",
+            "provider": "inworld",
+            "language": "en",
+            "gender": "male",
+            "preview": "craig.mp3"
+        },
+        {
+            "id": "deborah",
+            "voice_id": "Deborah",
+            "name": "Deborah",
+            "provider": "inworld",
+            "language": "en",
+            "gender": "female",
+            "preview": "deborah.mp3"
+        },
+        {
+            "id": "dennis",
+            "voice_id": "Dennis",
+            "name": "Dennis",
+            "provider": "inworld",
+            "language": "en",
+            "gender": "male",
+            "preview": "dennis.mp3"
+        },
+        {
+            "id": "dominus",
+            "voice_id": "Dominus",
+            "name": "Dominus",
+            "provider": "inworld",
+            "language": "en",
+            "gender": "male",
+            "preview": "dominus.mp3"
+        },
+        {
+            "id": "edward",
+            "voice_id": "Edward",
+            "name": "Edward",
+            "provider": "inworld",
+            "language": "en",
+            "gender": "male",
+            "preview": "edward.mp3"
+        },
+        {
+            "id": "hades",
+            "voice_id": "Hades",
+            "name": "Hades",
+            "provider": "inworld",
+            "language": "en",
+            "gender": "male",
+            "preview": "hades.mp3"
+        },
+        {
+            "id": "hana",
+            "voice_id": "Hana",
+            "name": "Hana",
+            "provider": "inworld",
+            "language": "en",
+            "gender": "female",
+            "preview": "hana.mp3"
+        },
+        {
+            "id": "luna",
+            "voice_id": "Luna",
+            "name": "Luna",
+            "provider": "inworld",
+            "language": "en",
+            "gender": "female",
+            "preview": "luna.mp3"
+        },
+        {
+            "id": "mark_en",
+            "voice_id": "Mark",
+            "name": "Mark",
+            "provider": "inworld",
+            "language": "en",
+            "gender": "male",
+            "preview": "mark_en.mp3"
+        },
+        {
+            "id": "olivia",
+            "voice_id": "Olivia",
+            "name": "Olivia",
+            "provider": "inworld",
+            "language": "en",
+            "gender": "female",
+            "preview": "olivia.mp3"
+        },
+        {
+            "id": "pixie",
+            "voice_id": "Pixie",
+            "name": "Pixie",
+            "provider": "inworld",
+            "language": "en",
+            "gender": "female",
+            "preview": "pixie.mp3"
+        },
+        {
+            "id": "ronald",
+            "voice_id": "Ronald",
+            "name": "Ronald",
+            "provider": "inworld",
+            "language": "en",
+            "gender": "male",
+            "preview": "ronald.mp3"
+        },
+        {
+            "id": "sarah",
+            "voice_id": "Sarah",
+            "name": "Sarah",
+            "provider": "inworld",
+            "language": "en",
+            "gender": "female",
+            "preview": "sarah.mp3"
+        },
+        {
+            "id": "theodore",
+            "voice_id": "Theodore",
+            "name": "Theodore",
+            "provider": "inworld",
+            "language": "en",
+            "gender": "male",
+            "preview": "theodore.mp3"
+        },
+        {
+            "id": "timothy",
+            "voice_id": "Timothy",
+            "name": "Timothy",
+            "provider": "inworld",
+            "language": "en",
+            "gender": "male",
+            "preview": "timothy.mp3"
+        },
+        {
+            "id": "wendy",
+            "voice_id": "Wendy",
+            "name": "Wendy",
+            "provider": "inworld",
+            "language": "en",
+            "gender": "female",
+            "preview": "wendy.mp3"
+        },
+        {
+            "id": "mark_elevenlabs",
+            "voice_id": "UgBBYS2sOqTuMpoF3BR0",
+            "name": "Mark (ElevenLabs)",
+            "provider": "elevenlabs",
+            "language": "en",
+            "gender": "male",
+            "preview": "mark_elevenlabs.mp3"
+        },
+        {
+            "id": "doctor_la_rosa",
+            "voice_id": "default-gcdd69qhgz8soklttuqjiw__doctor",
+            "name": "Doctor La Rosa",
+            "provider": "inworld",
+            "language": "es",
+            "gender": "male",
+            "is_cloned": true,
+            "preview": "doctor_la_rosa.mp3"
+        },
+        {
+            "id": "achernar_en",
+            "voice_id": "Achernar",
+            "name": "Achernar",
+            "provider": "gemini",
+            "language": "en",
+            "gender": "male",
+            "preview": "achernar_en.mp3"
+        },
+        {
+            "id": "achernar_es",
+            "voice_id": "Achernar",
+            "name": "Achernar",
+            "provider": "gemini",
+            "language": "es",
+            "gender": "male",
+            "preview": "achernar_es.mp3"
+        },
+        {
+            "id": "achird_en",
+            "voice_id": "Achird",
+            "name": "Achird",
+            "provider": "gemini",
+            "language": "en",
+            "gender": "female",
+            "preview": "achird_en.mp3"
+        },
+        {
+            "id": "achird_es",
+            "voice_id": "Achird",
+            "name": "Achird",
+            "provider": "gemini",
+            "language": "es",
+            "gender": "female",
+            "preview": "achird_es.mp3"
+        },
+        {
+            "id": "algenib_en",
+            "voice_id": "Algenib",
+            "name": "Algenib",
+            "provider": "gemini",
+            "language": "en",
+            "gender": "female",
+            "preview": "algenib_en.mp3"
+        },
+        {
+            "id": "algenib_es",
+            "voice_id": "Algenib",
+            "name": "Algenib",
+            "provider": "gemini",
+            "language": "es",
+            "gender": "female",
+            "preview": "algenib_es.mp3"
+        },
+        {
+            "id": "algieba_en",
+            "voice_id": "Algieba",
+            "name": "Algieba",
+            "provider": "gemini",
+            "language": "en",
+            "gender": "male",
+            "preview": "algieba_en.mp3"
+        },
+        {
+            "id": "algieba_es",
+            "voice_id": "Algieba",
+            "name": "Algieba",
+            "provider": "gemini",
+            "language": "es",
+            "gender": "male",
+            "preview": "algieba_es.mp3"
+        },
+        {
+            "id": "alnilam_en",
+            "voice_id": "Alnilam",
+            "name": "Alnilam",
+            "provider": "gemini",
+            "language": "en",
+            "gender": "male",
+            "preview": "alnilam_en.mp3"
+        },
+        {
+            "id": "alnilam_es",
+            "voice_id": "Alnilam",
+            "name": "Alnilam",
+            "provider": "gemini",
+            "language": "es",
+            "gender": "male",
+            "preview": "alnilam_es.mp3"
+        },
+        {
+            "id": "aoede_en",
+            "voice_id": "Aoede",
+            "name": "Aoede",
+            "provider": "gemini",
+            "language": "en",
+            "gender": "female",
+            "preview": "aoede_en.mp3"
+        },
+        {
+            "id": "aoede_es",
+            "voice_id": "Aoede",
+            "name": "Aoede",
+            "provider": "gemini",
+            "language": "es",
+            "gender": "female",
+            "preview": "aoede_es.mp3"
+        },
+        {
+            "id": "autonoe_en",
+            "voice_id": "Autonoe",
+            "name": "Autonoe",
+            "provider": "gemini",
+            "language": "en",
+            "gender": "male",
+            "preview": "autonoe_en.mp3"
+        },
+        {
+            "id": "autonoe_es",
+            "voice_id": "Autonoe",
+            "name": "Autonoe",
+            "provider": "gemini",
+            "language": "es",
+            "gender": "male",
+            "preview": "autonoe_es.mp3"
+        },
+        {
+            "id": "callirrhoe_en",
+            "voice_id": "Callirrhoe",
+            "name": "Callirrhoe",
+            "provider": "gemini",
+            "language": "en",
+            "gender": "female",
+            "preview": "callirrhoe_en.mp3"
+        },
+        {
+            "id": "callirrhoe_es",
+            "voice_id": "Callirrhoe",
+            "name": "Callirrhoe",
+            "provider": "gemini",
+            "language": "es",
+            "gender": "female",
+            "preview": "callirrhoe_es.mp3"
+        },
+        {
+            "id": "charon_en",
+            "voice_id": "Charon",
+            "name": "Charon",
+            "provider": "gemini",
+            "language": "en",
+            "gender": "male",
+            "preview": "charon_en.mp3"
+        },
+        {
+            "id": "charon_es",
+            "voice_id": "Charon",
+            "name": "Charon",
+            "provider": "gemini",
+            "language": "es",
+            "gender": "male",
+            "preview": "charon_es.mp3"
+        },
+        {
+            "id": "despina_en",
+            "voice_id": "Despina",
+            "name": "Despina",
+            "provider": "gemini",
+            "language": "en",
+            "gender": "female",
+            "preview": "despina_en.mp3"
+        },
+        {
+            "id": "despina_es",
+            "voice_id": "Despina",
+            "name": "Despina",
+            "provider": "gemini",
+            "language": "es",
+            "gender": "female",
+            "preview": "despina_es.mp3"
+        },
+        {
+            "id": "enceladus_en",
+            "voice_id": "Enceladus",
+            "name": "Enceladus",
+            "provider": "gemini",
+            "language": "en",
+            "gender": "male",
+            "preview": "enceladus_en.mp3"
+        },
+        {
+            "id": "enceladus_es",
+            "voice_id": "Enceladus",
+            "name": "Enceladus",
+            "provider": "gemini",
+            "language": "es",
+            "gender": "male",
+            "preview": "enceladus_es.mp3"
+        },
+        {
+            "id": "erinome_en",
+            "voice_id": "Erinome",
+            "name": "Erinome",
+            "provider": "gemini",
+            "language": "en",
+            "gender": "female",
+            "preview": "erinome_en.mp3"
+        },
+        {
+            "id": "erinome_es",
+            "voice_id": "Erinome",
+            "name": "Erinome",
+            "provider": "gemini",
+            "language": "es",
+            "gender": "female",
+            "preview": "erinome_es.mp3"
+        },
+        {
+            "id": "fenrir_en",
+            "voice_id": "Fenrir",
+            "name": "Fenrir",
+            "provider": "gemini",
+            "language": "en",
+            "gender": "male",
+            "preview": "fenrir_en.mp3"
+        },
+        {
+            "id": "fenrir_es",
+            "voice_id": "Fenrir",
+            "name": "Fenrir",
+            "provider": "gemini",
+            "language": "es",
+            "gender": "male",
+            "preview": "fenrir_es.mp3"
+        },
+        {
+            "id": "gacrux_en",
+            "voice_id": "Gacrux",
+            "name": "Gacrux",
+            "provider": "gemini",
+            "language": "en",
+            "gender": "female",
+            "preview": "gacrux_en.mp3"
+        },
+        {
+            "id": "gacrux_es",
+            "voice_id": "Gacrux",
+            "name": "Gacrux",
+            "provider": "gemini",
+            "language": "es",
+            "gender": "female",
+            "preview": "gacrux_es.mp3"
+        },
+        {
+            "id": "iapetus_en",
+            "voice_id": "Iapetus",
+            "name": "Iapetus",
+            "provider": "gemini",
+            "language": "en",
+            "gender": "male",
+            "preview": "iapetus_en.mp3"
+        },
+        {
+            "id": "iapetus_es",
+            "voice_id": "Iapetus",
+            "name": "Iapetus",
+            "provider": "gemini",
+            "language": "es",
+            "gender": "male",
+            "preview": "iapetus_es.mp3"
+        },
+        {
+            "id": "kore_en",
+            "voice_id": "Kore",
+            "name": "Kore",
+            "provider": "gemini",
+            "language": "en",
+            "gender": "female",
+            "preview": "kore_en.mp3"
+        },
+        {
+            "id": "kore_es",
+            "voice_id": "Kore",
+            "name": "Kore",
+            "provider": "gemini",
+            "language": "es",
+            "gender": "female",
+            "preview": "kore_es.mp3"
+        },
+        {
+            "id": "laomedeia_en",
+            "voice_id": "Laomedeia",
+            "name": "Laomedeia",
+            "provider": "gemini",
+            "language": "en",
+            "gender": "female",
+            "preview": "laomedeia_en.mp3"
+        },
+        {
+            "id": "laomedeia_es",
+            "voice_id": "Laomedeia",
+            "name": "Laomedeia",
+            "provider": "gemini",
+            "language": "es",
+            "gender": "female",
+            "preview": "laomedeia_es.mp3"
+        },
+        {
+            "id": "leda_en",
+            "voice_id": "Leda",
+            "name": "Leda",
+            "provider": "gemini",
+            "language": "en",
+            "gender": "female",
+            "preview": "leda_en.mp3"
+        },
+        {
+            "id": "leda_es",
+            "voice_id": "Leda",
+            "name": "Leda",
+            "provider": "gemini",
+            "language": "es",
+            "gender": "female",
+            "preview": "leda_es.mp3"
+        },
+        {
+            "id": "orus_en",
+            "voice_id": "Orus",
+            "name": "Orus",
+            "provider": "gemini",
+            "language": "en",
+            "gender": "male",
+            "preview": "orus_en.mp3"
+        },
+        {
+            "id": "orus_es",
+            "voice_id": "Orus",
+            "name": "Orus",
+            "provider": "gemini",
+            "language": "es",
+            "gender": "male",
+            "preview": "orus_es.mp3"
+        },
+        {
+            "id": "puck_en",
+            "voice_id": "Puck",
+            "name": "Puck",
+            "provider": "gemini",
+            "language": "en",
+            "gender": "male",
+            "preview": "puck_en.mp3"
+        },
+        {
+            "id": "puck_es",
+            "voice_id": "Puck",
+            "name": "Puck",
+            "provider": "gemini",
+            "language": "es",
+            "gender": "male",
+            "preview": "puck_es.mp3"
+        },
+        {
+            "id": "pulcherrima_en",
+            "voice_id": "Pulcherrima",
+            "name": "Pulcherrima",
+            "provider": "gemini",
+            "language": "en",
+            "gender": "female",
+            "preview": "pulcherrima_en.mp3"
+        },
+        {
+            "id": "pulcherrima_es",
+            "voice_id": "Pulcherrima",
+            "name": "Pulcherrima",
+            "provider": "gemini",
+            "language": "es",
+            "gender": "female",
+            "preview": "pulcherrima_es.mp3"
+        },
+        {
+            "id": "rasalgethi_en",
+            "voice_id": "Rasalgethi",
+            "name": "Rasalgethi",
+            "provider": "gemini",
+            "language": "en",
+            "gender": "male",
+            "preview": "rasalgethi_en.mp3"
+        },
+        {
+            "id": "rasalgethi_es",
+            "voice_id": "Rasalgethi",
+            "name": "Rasalgethi",
+            "provider": "gemini",
+            "language": "es",
+            "gender": "male",
+            "preview": "rasalgethi_es.mp3"
+        },
+        {
+            "id": "sadachbia_en",
+            "voice_id": "Sadachbia",
+            "name": "Sadachbia",
+            "provider": "gemini",
+            "language": "en",
+            "gender": "male",
+            "preview": "sadachbia_en.mp3"
+        },
+        {
+            "id": "sadachbia_es",
+            "voice_id": "Sadachbia",
+            "name": "Sadachbia",
+            "provider": "gemini",
+            "language": "es",
+            "gender": "male",
+            "preview": "sadachbia_es.mp3"
+        },
+        {
+            "id": "sadaltager_en",
+            "voice_id": "Sadaltager",
+            "name": "Sadaltager",
+            "provider": "gemini",
+            "language": "en",
+            "gender": "male",
+            "preview": "sadaltager_en.mp3"
+        },
+        {
+            "id": "sadaltager_es",
+            "voice_id": "Sadaltager",
+            "name": "Sadaltager",
+            "provider": "gemini",
+            "language": "es",
+            "gender": "male",
+            "preview": "sadaltager_es.mp3"
+        },
+        {
+            "id": "schedar_en",
+            "voice_id": "Schedar",
+            "name": "Schedar",
+            "provider": "gemini",
+            "language": "en",
+            "gender": "male",
+            "preview": "schedar_en.mp3"
+        },
+        {
+            "id": "schedar_es",
+            "voice_id": "Schedar",
+            "name": "Schedar",
+            "provider": "gemini",
+            "language": "es",
+            "gender": "male",
+            "preview": "schedar_es.mp3"
+        },
+        {
+            "id": "sulafat_en",
+            "voice_id": "Sulafat",
+            "name": "Sulafat",
+            "provider": "gemini",
+            "language": "en",
+            "gender": "female",
+            "preview": "sulafat_en.mp3"
+        },
+        {
+            "id": "sulafat_es",
+            "voice_id": "Sulafat",
+            "name": "Sulafat",
+            "provider": "gemini",
+            "language": "es",
+            "gender": "female",
+            "preview": "sulafat_es.mp3"
+        },
+        {
+            "id": "umbriel_en",
+            "voice_id": "Umbriel",
+            "name": "Umbriel",
+            "provider": "gemini",
+            "language": "en",
+            "gender": "male",
+            "preview": "umbriel_en.mp3"
+        },
+        {
+            "id": "umbriel_es",
+            "voice_id": "Umbriel",
+            "name": "Umbriel",
+            "provider": "gemini",
+            "language": "es",
+            "gender": "male",
+            "preview": "umbriel_es.mp3"
+        },
+        {
+            "id": "vindemiatrix_en",
+            "voice_id": "Vindemiatrix",
+            "name": "Vindemiatrix",
+            "provider": "gemini",
+            "language": "en",
+            "gender": "female",
+            "preview": "vindemiatrix_en.mp3"
+        },
+        {
+            "id": "vindemiatrix_es",
+            "voice_id": "Vindemiatrix",
+            "name": "Vindemiatrix",
+            "provider": "gemini",
+            "language": "es",
+            "gender": "female",
+            "preview": "vindemiatrix_es.mp3"
+        },
+        {
+            "id": "zephyr_en",
+            "voice_id": "Zephyr",
+            "name": "Zephyr",
+            "provider": "gemini",
+            "language": "en",
+            "gender": "female",
+            "preview": "zephyr_en.mp3"
+        },
+        {
+            "id": "zephyr_es",
+            "voice_id": "Zephyr",
+            "name": "Zephyr",
+            "provider": "gemini",
+            "language": "es",
+            "gender": "female",
+            "preview": "zephyr_es.mp3"
+        },
+        {
+            "id": "zubenelgenubi_en",
+            "voice_id": "Zubenelgenubi",
+            "name": "Zubenelgenubi",
+            "provider": "gemini",
+            "language": "en",
+            "gender": "male",
+            "preview": "zubenelgenubi_en.mp3"
+        },
+        {
+            "id": "zubenelgenubi_es",
+            "voice_id": "Zubenelgenubi",
+            "name": "Zubenelgenubi",
+            "provider": "gemini",
+            "language": "es",
+            "gender": "male",
+            "preview": "zubenelgenubi_es.mp3"
+        }
+    ]
+}

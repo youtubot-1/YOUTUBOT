@@ -63,7 +63,7 @@ def select_clips_for_scene(search_results, required_duration, num_clips_target=N
         num_clips_target = max(3, min(6, int(required_duration // 5)))
         
     # 2. Selection Strategy: FILTER-FIRST (Relevance + Bandwidth Cap)
-    MAX_PREFERRED_DURATION = 20.0
+    MAX_PREFERRED_DURATION = 15.0
     slice_duration = required_duration / num_clips_target
     
     preferred_hits = []

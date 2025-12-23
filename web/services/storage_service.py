@@ -3,6 +3,7 @@ Storage service for uploading videos to Supabase Storage.
 """
 import os
 import logging
+import subprocess
 from datetime import datetime
 from pathlib import Path
 
@@ -13,9 +14,69 @@ logger = logging.getLogger(__name__)
 BUCKET_NAME = "videos"
 
 
+def compress_video(input_path: str) -> str:
+    """
+    Compress video using FFmpeg with CRF 23 for optimal size/quality balance.
+    
+    Args:
+        input_path: Path to original video
+        
+    Returns:
+        Path to compressed video (or original if compression fails)
+    """
+    input_file = Path(input_path)
+    output_path = input_file.parent / f"{input_file.stem}_compressed.mp4"
+    
+    original_size = input_file.stat().st_size / (1024 * 1024)
+    logger.info(f"Compressing video: {original_size:.2f} MB")
+    
+    try:
+        # FFmpeg compression: CRF 23 for good quality, medium preset for speed
+        cmd = [
+            "ffmpeg", "-y",
+            "-i", str(input_path),
+            "-c:v", "libx264",
+            "-crf", "23",
+            "-preset", "medium",
+            "-c:a", "aac",
+            "-b:a", "128k",
+            "-movflags", "+faststart",  # Optimize for streaming
+            str(output_path)
+        ]
+        
+        result = subprocess.run(
+            cmd,
+            capture_output=True,
+            text=True,
+            timeout=600  # 10 minute timeout
+        )
+        
+        if result.returncode != 0:
+            logger.warning(f"FFmpeg compression failed: {result.stderr[:200]}")
+            return input_path  # Return original on failure
+        
+        compressed_size = output_path.stat().st_size / (1024 * 1024)
+        savings = (1 - compressed_size / original_size) * 100
+        logger.info(f"Compressed: {original_size:.2f} MB -> {compressed_size:.2f} MB ({savings:.1f}% reduction)")
+        
+        # Delete original, return compressed
+        os.remove(input_path)
+        return str(output_path)
+        
+    except subprocess.TimeoutExpired:
+        logger.warning("Compression timed out, using original file")
+        return input_path
+    except FileNotFoundError:
+        logger.warning("FFmpeg not found, skipping compression")
+        return input_path
+    except Exception as e:
+        logger.warning(f"Compression error: {e}, using original file")
+        return input_path
+
+
 def upload_video_to_storage(local_path: str, user_id: str, video_id: str) -> str:
     """
-    Upload video file to Supabase Storage.
+    Compress and upload video file to Supabase Storage.
     
     Args:
         local_path: Path to local video file
@@ -35,6 +96,9 @@ def upload_video_to_storage(local_path: str, user_id: str, video_id: str) -> str
     if not local_file.exists():
         raise FileNotFoundError(f"Video file not found: {local_path}")
     
+    # Compress video before upload
+    compressed_path = compress_video(local_path)
+    
     # Generate unique filename with user folder
     timestamp = datetime.utcnow().strftime("%Y%m%d_%H%M%S")
     filename = f"{user_id}/{video_id}_{timestamp}.mp4"
@@ -42,7 +106,7 @@ def upload_video_to_storage(local_path: str, user_id: str, video_id: str) -> str
     logger.info(f"Uploading video to storage: {filename}")
     
     # Read file
-    with open(local_path, "rb") as f:
+    with open(compressed_path, "rb") as f:
         file_data = f.read()
     
     file_size_mb = len(file_data) / (1024 * 1024)
@@ -66,8 +130,8 @@ def upload_video_to_storage(local_path: str, user_id: str, video_id: str) -> str
     
     # Delete local file after successful upload
     try:
-        os.remove(local_path)
-        logger.info(f"Deleted local file: {local_path}")
+        os.remove(compressed_path)
+        logger.info(f"Deleted local file: {compressed_path}")
     except Exception as e:
         logger.warning(f"Failed to delete local file (continuing): {e}")
     
