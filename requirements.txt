@@ -14,22 +14,6 @@ google-generativeai
 google-cloud-aiplatform
 google-cloud-texttospeech
 
-# Core
-python-dotenv
-requests
-aiohttp
-
-# Content & Audio
-youtube-transcript-api
-anthropic
-elevenlabs
-
-# Visuals
-openai
-google-generativeai
-google-cloud-aiplatform
-google-cloud-texttospeech
-
 # Video & Upload
 moviepy<2.0
 google-api-python-client
@@ -37,5 +21,3 @@ google-auth-oauthlib
 google-auth-httplib2
 google-api-core
 ffmpeg-python
-pytest
-pytest-asyncio

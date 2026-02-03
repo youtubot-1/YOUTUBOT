@@ -26,34 +26,12 @@ async def main():
     parser = ArgumentParser(description="YouTube Automation Bot")
     subparsers = parser.add_subparsers(dest="command")
     
-    # Full production command
-    auto_parser = subparsers.add_parser("generate_video")
-    auto_parser.add_argument("--topic", required=True)
-    auto_parser.add_argument("--duration", type=float, default=1.0)
-    auto_parser.add_argument("--style", default="cinematic")
-    auto_parser.add_argument("--visual-source", choices=["ai_images", "stock_video"], default="ai_images")
-    auto_parser.add_argument("--provider", default="google")
-    auto_parser.add_argument("--audio-provider", default="gemini")
-    auto_parser.add_argument("--language", default="en")
-    auto_parser.add_argument("--url", help="YouTube URL for transcript")
-    auto_parser.add_argument("--instructions", help="Target audience")
-    auto_parser.add_argument("--subtitle-style", default="default")
-    auto_parser.add_argument("--no-music", action="store_true")
-    auto_parser.add_argument("--no-effects", action="store_true")
-    auto_parser.add_argument("--skip-video", action="store_true")
-    
-    # Batch production command
-    batch_parser = subparsers.add_parser("batch")
-    batch_parser.add_argument("--topics", required=True, help="Comma-separated topics OR path to .txt file")
-    batch_parser.add_argument("--config", help="JSON config file for shared settings")
-    batch_parser.add_argument("--max-concurrent", type=int, default=3)
-    
-    # Upload command
-    upload_parser = subparsers.add_parser("upload")
-    upload_parser.add_argument("--file", required=True)
-    upload_parser.add_argument("--title", required=True)
-    upload_parser.add_argument("--description", default="")
-    upload_parser.add_argument("--tags", default="")
+    # TODO: Upload command (not yet implemented)
+    # upload_parser = subparsers.add_parser("upload")
+    # upload_parser.add_argument("--file", required=True)
+    # upload_parser.add_argument("--title", required=True)
+    # upload_parser.add_argument("--description", default="")
+    # upload_parser.add_argument("--tags", default="")
 
     # Script Generation command (Standalone)
     script_parser = subparsers.add_parser("generate_script")
@@ -135,17 +113,7 @@ async def main():
     args = parser.parse_args()
     
     # Route to workflows (NO BUSINESS LOGIC HERE)
-    if args.command == "generate_video":
-        config = process_args(args)
-        result = await run_full_production(config)
-        
-        if result["success"]:
-            print(f"✓ Video created: {result['data']['video_path']}")
-        else:
-            print(f"✗ Failed: {result['error']}")
-            sys.exit(1)
-    
-    elif args.command == "generate_script":
+    if args.command == "generate_script":
         print(f"📜 Starting script generation for: {args.topic}")
         
         # 1. Create typed config
@@ -209,38 +177,9 @@ async def main():
             print(f"✗ Production failed: {e}")
             sys.exit(1)
     
-    elif args.command == "batch":
-        print(f"🚀 Starting batch production for: {args.topics}")
-        results = await run_batch_production(
-            args.topics,
-            args.config,
-            args.max_concurrent
-        )
-        
-        success_count = sum(1 for r in results if r["success"])
-        print(f"Completed: {success_count}/{len(results)} successful")
-        
-        # Print details for failed items
-        for r in results:
-            if not r["success"]:
-                print(f"  - Failed: {r.get('data', {}).get('topic', 'Unknown Topic')} -> {r['error']}")
-    
-    elif args.command == "upload":
-        tags_list = args.tags.split(',') if args.tags else []
-        result = run_upload_workflow(
-            args.file,
-            args.title,
-            args.description,
-            tags_list
-        )
-        
-        if result["success"]:
-            print("✓ Upload successful")
-            print(f"URL: {result['data']['url']}")
-        else:
-            print(f"✗ Upload failed: {result['error']}")
-            sys.exit(1)
-    
+    # TODO: batch command (not yet implemented)
+    # TODO: upload command (not yet implemented)
+
     else:
         parser.print_help()
 
